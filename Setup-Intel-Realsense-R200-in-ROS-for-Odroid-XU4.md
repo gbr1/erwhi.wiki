@@ -29,7 +29,10 @@ It's quick difficult but easily follow this steps:<br />
 `roslaunch realsense_camera realsense_r200_only_color_image.launch`<br />
 open a new terminal tab and type:<br />
 `rosrun image_view image_view image:=/camera/color/image_raw`
-
+<br />
+<br />
+**NOTE**<br />
+Connect R200 directly to Odroid or with a usb longer cable.  DO NOT USE POWERED HUBS OR HUBS.
 
 
 
